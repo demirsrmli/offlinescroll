@@ -1,0 +1,16 @@
+OfflineScroll Privacy Policy
+Effective November 19, 2026
+
+OfflineScroll discovers and plays videos stored on your Android device. Local video discovery, playback, and comments work without internet access or an account.
+
+Video access and processing
+When you permit library access, Android MediaStore provides details about accessible local videos. If you allow only selected media, the feed uses the selection Android makes available. Choosing local files through Android grants access to those files. You can decline, change, or revoke media permissions in Android Settings. OfflineScroll keeps a private SQLite cache of accessible video identifiers and metadata such as names, folders, dates, sizes, and durations. It checks local files in small batches while the app is open. Thumbnails are cached in memory. The app reads video files to play them locally and does not upload, move, modify, or delete the originals.
+
+Comments and retention
+Video comments are private notes associated with a video identifier. A separate SQLite database on the device stores the note text and its last change time. Comments and their identifiers can remain after a video disappears, so they stay available if its source returns. You can edit or delete comments while viewing the video. Settings, chosen sources, likes, favorites, hidden flags, and optional playback history also stay in private app storage. In Settings, Clear local app data removes the index, comments, preferences, favorites, history, and retained document access. Android Settings also lets you clear app storage. Neither action deletes the original videos. App backups are disabled and Android backup and transfer rules exclude these records.
+
+Sharing and external links
+OfflineScroll has no internet permission. If you tap Share and select an app through Android, the chosen app gets temporary read access to one video. That app handles any copying, sending, or uploading. Comments are not included. An external link opens in another app when you choose it.
+
+Privacy contact
+OfflineScroll project maintainer inquiries can be submitted through the project's issue tracker at https://github.com/demirsrmli/offlinescroll/issues. Do not include private videos, notes, or device identifiers in a public submission.

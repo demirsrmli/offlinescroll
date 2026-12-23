@@ -1,0 +1,16 @@
+OfflineScroll Gizlilik Politikası
+Yürürlük tarihi 19 Kasım 2026
+
+OfflineScroll, Android cihazında saklanan videoları bulur ve oynatır. Yerel video bulma, oynatma ve yorumlar internet bağlantısı veya hesap gerektirmez.
+
+Video erişimi ve işleme
+Galeri erişimine izin verdiğinde Android MediaStore erişilebilir yerel videolar hakkında bilgi sağlar. Yalnızca seçili medyaya izin verirsen, akış Android’in erişime açtığı seçimle sınırlı kalır. Android üzerinden tek tek yerel dosya seçmek o dosyalara erişim sağlar. Medya izinlerini Android Ayarları’ndan reddedebilir, değiştirebilir veya kaldırabilirsin. OfflineScroll, video tanımlayıcılarını ve dosya adı, klasör, tarih, boyut ve süre gibi bilgileri cihazdaki özel SQLite önbelleğinde saklar. Uygulama açıkken dosyaları küçük gruplar halinde kontrol eder. Önizlemeler bellekte tutulur. Video dosyaları cihazda oynatılmak için okunur. OfflineScroll özgün dosyaları yüklemez, taşımaz, değiştirmez veya silmez.
+
+Yorumlar ve saklama süresi
+Video yorumları bir video tanımlayıcısıyla ilişkili özel notlardır. Not metni ve son değişiklik zamanı cihazdaki ayrı bir SQLite veritabanında saklanır. Video kaybolduğunda not ve tanımlayıcısı saklanabilir. Kaynak geri dönerse not yeniden görüntülenebilir. Videoyu izlerken yorumları düzenleyebilir veya silebilirsin. Ayarlar, seçili kaynaklar, beğeniler, kayıtlı videolar, gizleme işaretleri ve isteğe bağlı izleme geçmişi de özel uygulama alanında kalır. Ayarlar’daki Yerel uygulama verilerini temizle, dizini, yorumları, tercihleri, kaydedilenleri ve geçmişi siler ve saklanan belge erişimlerini kaldırır. Android Ayarları’ndan da uygulama depolama alanını temizleyebilirsin. Bu işlemler özgün videoları silmez. Uygulama yedeklemesi kapalıdır ve Android yedekleme ve aktarım kuralları bu kayıtları dışlar.
+
+Paylaşım ve dış bağlantılar
+OfflineScroll internet iznine sahip değildir. Paylaş’a dokunup Android üzerinden bir alıcı uygulama seçtiğinde o uygulama tek bir video için geçici okuma izni alır. Kopyalama, gönderme veya yüklemeyi alıcı uygulama yönetir. Yorumlar paylaşıma eklenmez. Dış bağlantılar seçtiğinde başka bir uygulamada açılır.
+
+Gizlilik iletişimi
+OfflineScroll proje sorumlusuna https://github.com/demirsrmli/offlinescroll/issues üzerinden ulaşabilirsin. Herkese açık bildirime özel video, not veya cihaz tanımlayıcısı ekleme.

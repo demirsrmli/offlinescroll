@@ -1,0 +1,14 @@
+<resources>
+    <style name="Theme.OfflineScroll" parent="android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:fontFamily">@font/dm_sans</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowActionModeOverlay">true</item>
+        <item name="android:colorAccent">#111111</item>
+        <item name="android:windowBackground">#FFFFFF</item>
+    </style>
+    <style name="Theme.OfflineScroll.Starting" parent="Theme.SplashScreen">
+        <item name="windowSplashScreenBackground">#FFFFFF</item>
+        <item name="windowSplashScreenAnimatedIcon">@drawable/logo_light</item>
+        <item name="postSplashScreenTheme">@style/Theme.OfflineScroll</item>
+    </style>
+</resources>
